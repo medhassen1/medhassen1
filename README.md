@@ -43,12 +43,6 @@
 | [quiver](https://github.com/medhassen1/quiver) | Small dynamically typed language with a bytecode compiler, stack VM, formatter, profiler, and REPL. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | [threebody-lab](https://github.com/medhassen1/three-body-problem-s-solution-simulator-) | Search, certification, and robustness analysis of periodic three-body orbits, plus an interactive simulator. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 
-## Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=medhassen1&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-</p>
-
 ## Languages
 
 Arabic · French · Turkish · English
