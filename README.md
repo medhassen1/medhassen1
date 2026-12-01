@@ -23,16 +23,7 @@
 
 ## Tech stack
 
-#### Stats
-
-<p align="center">
-  <img src="profile-3d-contrib/profile-night-green.svg" alt="3D contribution graph" width="100%" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=medhassen1&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E&stroke=30363D" alt="Contribution streak" />
-</p>
-
-## Languages
+#### Languages
 
 <img src="https://skillicons.dev/icons?i=c,cpp,rust,python,ts,js" height="40" alt="C, C++, Rust, Python, TypeScript, JavaScript" />
 
@@ -60,6 +51,15 @@
 | [vault](https://github.com/medhassen1/vault) | Git-like version control system: merging, rebasing, packed storage, and a network protocol. | ![Rust](https://img.shields.io/badge/Rust-DEA584?style=flat-square&logo=rust&logoColor=black) |
 | [quiver](https://github.com/medhassen1/quiver) | Small dynamically typed language with a bytecode compiler, stack VM, formatter, profiler, and REPL. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | [threebody-lab](https://github.com/medhassen1/three-body-problem-s-solution-simulator-) | Search, certification, and robustness analysis of periodic three-body orbits, plus an interactive simulator. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+
+## Stats
+
+<p align="center">
+  <img src="profile-3d-contrib/profile-night-green.svg" alt="3D contribution graph" width="100%" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=medhassen1&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E&stroke=30363D" alt="Contribution streak" />
+</p>
 
 ## Languages
 
